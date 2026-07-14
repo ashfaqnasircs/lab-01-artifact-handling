@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: Write
+  contents: write
   actions: write
   checks: write
 
